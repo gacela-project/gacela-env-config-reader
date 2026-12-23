@@ -11,7 +11,7 @@ composer require gacela-project/gacela-env-config-reader
 | | |
 |---|---|
 | PHP | `>=8.3` |
-| `gacela-project/gacela` | `^2.4` |
+| `gacela-project/gacela` | `^2.9` |
 | `symfony/dotenv` | `^6.4 \|\| ^7.0 \|\| ^8.0` |
 
 Gacela 2.0 raised its own PHP floor to 8.3, so this package cannot be used on an

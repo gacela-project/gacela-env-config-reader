@@ -18,7 +18,7 @@
     ],
     "require": {
         "php": ">=8.3",
-        "gacela-project/gacela": "^2.4",
+        "gacela-project/gacela": "^2.9",
         "symfony/dotenv": "^6.4 || ^7.0 || ^8.0"
     },
     "require-dev": {
