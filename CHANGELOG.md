@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.5.0](https://github.com/gacela-project/gacela-env-config-reader/compare/0.4.0...0.5.0) - 2026-12-23
+
+### Changed
+
+- **BC** Requires `gacela-project/gacela: ^2.9` (was `^2.4`). The reader itself did not change. An application on Gacela 2.4 to 2.8 can stay on `0.4.0`
+
+### Development
+
+- CI also runs the tests on PHP 8.6
+
+## [0.4.0](https://github.com/gacela-project/gacela-env-config-reader/compare/0.3...0.4.0) - 2026-08-17
+
 **Breaking for consumers.** This release moves the package onto Gacela 2.x and drops every PHP version below 8.3. An application that cannot take both of those cannot take this release; stay on `0.3`, which works against Gacela 1.x.
 
 ### Changed
